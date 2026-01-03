@@ -1,12 +1,75 @@
-# React + Vite
+# SignFusion Language
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Overview
+SignFusion Language is a web application designed to help users learn and practice sign language through interactive lessons, quizzes, and visual components.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🧠 Problem Statement
+Learning sign language is challenging due to the lack of interactive and engaging platforms. Most learners struggle with practice, progress tracking, and real-time feedback.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✅ Solution
+SignFusion provides a structured and interactive learning experience with lessons, quizzes, progress tracking, and a user-friendly interface to make sign language learning accessible and engaging.
+
+---
+
+## 🚀 Features
+- User authentication (Login & Signup)
+- Interactive sign language lessons
+- Quiz and quiz history tracking
+- Leaderboard and statistics
+- Clean and responsive UI
+- Modular React components
+
+---
+
+## 🛠 Tech Stack
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- ESLint
+
+---
+
+## 📂 Project Structure
+signfusion-language/
+│── public/
+│── src/
+│ ├── Components/
+│ ├── assets/
+│ ├── data/
+│ ├── util/
+│ ├── App.jsx
+│ ├── main.jsx
+│── README.md
+
+yaml
+Copy code
+
+---
+
+## ▶️ How to Run Locally
+
+1. Clone the repository
+```bash
+git clone https://github.com/kabi-60/signfusion-language.git
+cd signfusion-language
+Install dependencies
+
+bash
+Copy code
+npm install
+Start the development server
+
+bash
+Copy code
+npm run dev
+📊 Outcome
+The application provides an interactive platform for learning sign language with quizzes, performance tracking, and structured content.
+
+👨‍💻 Author
+Kabilash
